@@ -5,15 +5,6 @@ The dataset contains information on company layoffs across industries, including
 
 The goal is to transform the raw dataset into a clean, standardized version ready for further analysis or visualization.
 
-📂 Project Structure
-
-├── data/
-│   ├── layoffs.csv              # Raw dataset
-│   ├── Cleaned_layoffs.csv      # Final cleaned dataset
-├── sql/
-│   └── data_cleaning_by_MySQL.sql   # SQL cleaning script
-└── README.md
-
 ## Tools Used
 
 MySQL (Data cleaning and transformation)
