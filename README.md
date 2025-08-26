@@ -5,6 +5,7 @@ The dataset contains information on company layoffs across industries, including
 
 The goal is to transform the raw dataset into a clean, standardized version ready for further analysis or visualization.
 
+
 ## Tools Used
 
 MySQL (Data cleaning and transformation)
