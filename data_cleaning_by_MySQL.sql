@@ -79,6 +79,10 @@ where industry like 'Crypto%';
 select *
 from layoffs_staging;
 
+select distinct country
+from layoffs_staging
+order by 1;
+
 update layoffs_staging
 set country = 'United States'
 where country like 'United States%';
@@ -91,11 +95,6 @@ modify column `date` date;
 
 select *
 from layoffs_staging;
-
-select *
-from layoffs_staging
-where total_laid_off is null and
-percentage_laid_off is null;
 
 select *
 from layoffs_staging
@@ -114,14 +113,14 @@ select t1.industry, t2.industry
 from layoffs_staging as t1
 join layoffs_staging as t2
 	on t1.company = t2.company
-where (t1.industry is null or t1.industry = '')
+where t1.industry is null
 and t2.industry is not null;
 
 update layoffs_staging t1
 join layoffs_staging t2
     on t1.company = t2.company
 set t1.industry = t2.industry
-where (t1.industry is null or t1.industry = '')
+where t1.industry is null
   and t2.industry is not null;
   
   select *
@@ -142,3 +141,6 @@ from layoffs_staging;
 
 alter table layoffs_staging
 drop column row_num;
+
+select *
+from layoffs_staging;
